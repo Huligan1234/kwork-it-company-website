@@ -1,0 +1,376 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang="uz"&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+&lt;meta name="description" content="NEXORA - Zamonaviy raqamli yechimlar va IT xizmatlari. Veb-saytlar, mobil ilovalar va raqamli transformatsiya.">&gt;
+&lt;meta name="keywords" content="NEXORA, IT, dasturlash, veb-sayt, mobil ilova, raqamli transformatsiya"&gt;
+&lt;meta name="author" content="NEXORA"&gt;
+&lt;meta property="og:title" content="NEXORA - Raqamli Yechimlar Agentligi"&gt;
+&lt;meta property="og:description" content="Kelajak texnologiyalari bilan bizning bilan tanishing">&gt;
+&lt;meta property="og:type" content="website"&gt;
+&lt;title&gt;NEXORA - Raqamli Yechimlar Agentligi | IT va Dasturlash&lt;/title&gt;
+&lt;style&gt;
+:root{--navy:#0a0e1a;--navy-light:#111827;--navy-mid:#1a2332;--cyan:#00d4ff;--cyan-dark:#00a8cc;--blue:#0066ff;--white:#ffffff;--text:#e5e7eb;--text-muted:#9ca3af;--text-dim:#6b7280;--accent-gradient:linear-gradient(135deg,#00d4ff 0%,#0066ff 100%)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--navy);color:var(--text);line-height:1.6;overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;background:rgba(10,14,26,0.95);backdrop-filter:blur(16px);z-index:1000;padding:0 2rem;border-bottom:1px solid rgba(0,212,255,0.1)}
+.nav-container{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-size:1.6rem;font-weight:800;color:var(--white);text-decoration:none;letter-spacing:1px}
+.logo .nex{background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-links{display:flex;gap:1.5rem;list-style:none;align-items:center}
+.nav-links a{color:var(--text-muted);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color 0.3s;letter-spacing:0.5px}
+.nav-links a:hover,.nav-links a:focus{color:var(--cyan)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:5px}
+.hamburger span{width:25px;height:2px;background:var(--cyan);transition:0.3s}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:var(--navy);padding:2rem}
+.hero-bg{position:absolute;top:0;left:0;right:0;bottom:0;overflow:hidden}
+.hero-orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:0.15;animation:orbFloat 8s ease-in-out infinite}
+.hero-orb-1{width:400px;height:400px;background:var(--cyan);top:-100px;right:-100px;animation-delay:0s}
+.hero-orb-2{width:300px;height:300px;background:var(--blue);bottom:-50px;left:-50px;animation-delay:2s}
+.hero-orb-3{width:200px;height:200px;background:var(--cyan);top:50%;left:50%;transform:translate(-50%,-50%);animation-delay:4s}
+@keyframes orbFloat{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(20px,-20px) scale(1.05)}}
+.hero-grid{position:absolute;top:0;left:0;right:0;bottom:0;background-image:linear-gradient(rgba(0,212,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,0.03) 1px,transparent 1px);background-size:60px 60px}
+.hero-content{position:relative;z-index:2;max-width:700px;margin:0 auto;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(0,212,255,0.08);border:1px solid rgba(0,212,255,0.25);color:var(--cyan);padding:0.5rem 1.25rem;border-radius:50px;font-size:0.8rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.5rem}
+.hero-badge .dot{width:6px;height:6px;background:var(--cyan);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.3}}
+.hero h1{font-size:3.5rem;font-weight:800;line-height:1.15;margin-bottom:1.5rem;color:var(--white)}
+.hero h1 .gradient{background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:1.15rem;color:var(--text-muted);margin-bottom:2.5rem;max-width:550px;margin-left:auto;margin-right:auto}
+.hero-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{padding:0.875rem 2rem;border-radius:8px;font-size:1rem;font-weight:600;text-decoration:none;transition:all 0.3s;cursor:pointer;border:none;display:inline-flex;align-items:center;gap:0.5rem;font-family:inherit}
+.btn-cyan{background:var(--accent-gradient);color:var(--navy)}
+.btn-cyan:hover{transform:translateY(-2px);box-shadow:0 10px 40px rgba(0,212,255,0.3)}
+.btn-outline{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,0.15)}
+.btn-outline:hover{border-color:var(--cyan);color:var(--cyan)}
+section{padding:5rem 2rem;position:relative}
+.container{max-width:1200px;margin:0 auto}
+.section-header{text-align:center;margin-bottom:3.5rem}
+.section-header .label{background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:0.8rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:0.75rem;display:block}
+.section-header h2{font-size:2.5rem;color:var(--white);font-weight:700}
+.section-header p{color:var(--text-muted);margin-top:0.75rem;max-width:600px;margin-left:auto;margin-right:auto}
+.services{background:var(--navy-light)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.service-card{background:var(--navy-mid);border-radius:16px;padding:2rem;border:1px solid rgba(0,212,255,0.08);transition:all 0.4s;position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--accent-gradient);opacity:0;transition:opacity 0.4s}
+.service-card:hover{transform:translateY(-8px);border-color:rgba(0,212,255,0.25);box-shadow:0 20px 60px rgba(0,0,0,0.4)}
+.service-card:hover::before{opacity:1}
+.service-icon{width:56px;height:56px;background:rgba(0,212,255,0.08);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.25rem;border:1px solid rgba(0,212,255,0.15)}
+.service-card h3{color:var(--white);font-size:1.2rem;margin-bottom:0.75rem}
+.service-card p{color:var(--text-muted);font-size:0.9rem}
+.portfolio{background:var(--navy)}
+.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem}
+.portfolio-card{background:var(--navy-mid);border-radius:16px;overflow:hidden;border:1px solid rgba(0,212,255,0.08);transition:all 0.3s}
+.portfolio-card:hover{transform:translateY(-5px);border-color:rgba(0,212,255,0.25);box-shadow:0 20px 60px rgba(0,0,0,0.4)}
+.portfolio-img{height:200px;position:relative;overflow:hidden}
+.portfolio-img-1{background:linear-gradient(135deg,#0a1628 0%,#1a2a4a 100%)}
+.portfolio-img-2{background:linear-gradient(135deg,#0f1a2e 0%,#162040 100%)}
+.portfolio-img-3{background:linear-gradient(135deg,#0d1520 0%,#1e2d45 100%)}
+.portfolio-img .mock{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:3rem;opacity:0.6}
+.portfolio-info{padding:1.5rem}
+.portfolio-info .tag{display:inline-block;background:rgba(0,212,255,0.08);color:var(--cyan);padding:0.25rem 0.75rem;border-radius:20px;font-size:0.75rem;font-weight:600;margin-bottom:0.75rem;border:1px solid rgba(0,212,255,0.15)}
+.portfolio-info h3{color:var(--white);font-size:1.1rem;margin-bottom:0.5rem}
+.portfolio-info p{color:var(--text-muted);font-size:0.9rem}
+.process{background:var(--navy-light)}
+.process-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;position:relative}
+.process-step{text-align:center;position:relative}
+.step-number{width:60px;height:60px;background:var(--navy-mid);border:2px solid rgba(0,212,255,0.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:800;color:var(--cyan);margin:0 auto 1.25rem;transition:all 0.3s}
+.process-step:hover .step-number{background:rgba(0,212,255,0.1);border-color:var(--cyan);box-shadow:0 0 30px rgba(0,212,255,0.2)}
+.process-step h3{color:var(--white);font-size:1.1rem;margin-bottom:0.5rem}
+.process-step p{color:var(--text-muted);font-size:0.85rem}
+.contact{background:var(--navy)}
+.contact-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.contact-info h3{color:var(--white);font-size:1.5rem;margin-bottom:1rem}
+.contact-info>p{color:var(--text-muted);margin-bottom:2rem}
+.contact-item{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem}
+.contact-item .icon{width:44px;height:44px;background:rgba(0,212,255,0.08);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid rgba(0,212,255,0.15)}
+.contact-item .detail h4{color:var(--white);font-size:0.95rem;margin-bottom:0.25rem}
+.contact-item .detail p{color:var(--text-muted);font-size:0.9rem}
+.contact-form{background:var(--navy-mid);border-radius:16px;padding:2.5rem;border:1px solid rgba(0,212,255,0.1)}
+.form-group{margin-bottom:1.25rem}
+.form-group label{display:block;color:var(--text);font-size:0.85rem;font-weight:600;margin-bottom:0.5rem;letter-spacing:0.5px}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:0.75rem 1rem;background:var(--navy-light);border:1px solid rgba(0,212,255,0.12);border-radius:8px;color:var(--white);font-size:0.95rem;transition:all 0.3s;font-family:inherit}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 20px rgba(0,212,255,0.1)}
+.form-group textarea{resize:vertical;min-height:120px}
+.form-group input::placeholder,.form-group textarea::placeholder{color:var(--text-dim)}
+.form-success{display:none;background:rgba(0,212,255,0.08);border:1px solid rgba(0,212,255,0.3);color:var(--cyan);padding:1rem;border-radius:8px;text-align:center;margin-top:1rem;font-weight:600}
+.form-success.show{display:block}
+.demo-note{text-align:center;color:var(--text-dim);font-size:0.8rem;margin-top:2rem;font-style:italic}
+footer{background:var(--navy-light);padding:3rem 2rem 1.5rem;border-top:1px solid rgba(0,212,255,0.08)}
+.footer-content{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:2rem}
+.footer-brand .logo{margin-bottom:1rem;display:inline-block;font-size:1.3rem}
+.footer-brand p{color:var(--text-muted);font-size:0.9rem}
+.footer-col h4{color:var(--white);font-size:0.9rem;margin-bottom:1rem;letter-spacing:1px;text-transform:uppercase}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:0.5rem}
+.footer-col ul a{color:var(--text-muted);text-decoration:none;font-size:0.9rem;transition:color 0.3s}
+.footer-col ul a:hover{color:var(--cyan)}
+.footer-bottom{max-width:1200px;margin:0 auto;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.05);text-align:center;color:var(--text-dim);font-size:0.85rem}
+@media(max-width:768px){
+.hamburger{display:flex}
+.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--navy-light);flex-direction:column;padding:1.5rem;gap:1rem;border-top:1px solid rgba(0,212,255,0.1)}
+.nav-links.open{display:flex}
+.hero h1{font-size:2.2rem}
+.hero p{font-size:1rem}
+.contact-wrapper{grid-template-columns:1fr;gap:2rem}
+.footer-content{grid-template-columns:1fr;gap:2rem}
+.services-grid,.portfolio-grid{grid-template-columns:1fr}
+.process-steps{grid-template-columns:1fr 1fr}
+section{padding:3rem 1.5rem}
+.section-header h2{font-size:1.8rem}
+}
+@media(max-width:480px){
+.hero h1{font-size:1.8rem}
+.hero-buttons{flex-direction:column;align-items:center}
+.process-steps{grid-template-columns:1fr}
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;nav&gt;
+&lt;div class="nav-container"&gt;
+&lt;a href="#hero" class="logo" aria-label="NEXORA bosh sahifa"&gt;&lt;span class="nex"&gt;NEXO&lt;/span&gt;RA&lt;/a&gt;
+&lt;ul class="nav-links" id="navLinks" role="navigation" aria-label="Asosiy navigatsiya"&gt;
+&lt;li&gt;&lt;a href="#services"&gt;Xizmatlar&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#portfolio"&gt;Portfolio&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#process"&gt;Jarayon&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#contact"&gt;Aloqa&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;button class="hamburger" id="hamburger" aria-label="Menyuni ochish" aria-expanded="false"&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;/nav&gt;
+&lt;section class="hero" id="hero"&gt;
+&lt;div class="hero-bg" aria-hidden="true"&gt;
+&lt;div class="hero-orb hero-orb-1"&gt;&lt;/div&gt;
+&lt;div class="hero-orb hero-orb-2"&gt;&lt;/div&gt;
+&lt;div class="hero-orb hero-orb-3"&gt;&lt;/div&gt;
+&lt;div class="hero-grid"&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="hero-content"&gt;
+&lt;div class="hero-badge"&gt;&lt;span class="dot"&gt;&lt;/span&gt; Raqamli Yechimlar&lt;/div&gt;
+&lt;h1&gt;Kelajak texnologiyalari &lt;span class="gradient"&gt;bugun&lt;/span&gt; boshlanadi&lt;/h1&gt;
+&lt;p&gt;NEXORA — zamonaviy veb-saytlar, mobil ilovalar va raqamli yechimlar yaratuvchi professional IT agentlik. Biznesingizni raqamli dunyoga olib chiqamiz.&lt;/p&gt;
+&lt;div class="hero-buttons"&gt;
+&lt;a href="#contact" class="btn btn-cyan"&gt;Loyihani boshlash&lt;/a&gt;
+&lt;a href="#portfolio" class="btn btn-outline"&gt;Ishlarimizni korish&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="services" id="services"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="label"&gt;Xizmatlarimiz&lt;/span&gt;
+&lt;h2&gt;Raqamli yechimlar to'plami&lt;/h2&gt;
+&lt;p&gt;Biznesingiz uchun kerakli barcha IT xizmatlar bir joyda&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="services-grid"&gt;
+&lt;article class="service-card"&gt;
+&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#127760;&lt;/div&gt;
+&lt;h3&gt;Veb-sayt ishlab chiqish&lt;/h3&gt;
+&lt;p&gt;Zamonaviy, responsive va tez veb-saytlar. Korporativ saytlar, e-commerce va landing sahifalar.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="service-card"&gt;
+&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#128241;&lt;/div&gt;
+&lt;h3&gt;Mobil ilovalar&lt;/h3&gt;
+&lt;p&gt;iOS va Android uchun native va cross-platform mobil ilovalar. Foydalanuvchi tajribasi birinchi o'rinda.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="service-card"&gt;
+&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#127912;&lt;/div&gt;
+&lt;h3&gt;UI/UX dizayn&lt;/h3&gt;
+&lt;p&gt;Foydalanuvchilarga qulay va chiroyli interfeyslar dizayni. Prototiplash va vizual dizayn.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="service-card"&gt;
+&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#9881;&amp;#65039;&lt;/div&gt;
+&lt;h3&gt;Backend ishlab chiqish&lt;/h3&gt;
+&lt;p&gt;Kuchli va xavfsiz server yechimlari. API ishlab chiqish, ma'lumotlar bazasi va cloud xizmatlar.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="service-card"&gt;
+&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#128640;&lt;/div&gt;
+&lt;h3&gt;Raqamli marketing&lt;/h3&gt;
+&lt;p&gt;SEO optimallashtirish, kontent marketing va ijtimoiy tarmoqlar strategiyasi.&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="service-card"&gt;
+&lt;div class="service-icon" aria-hidden="true"&gt;&amp;#128161;&lt;/div&gt;
+&lt;h3&gt;IT konsalting&lt;/h3&gt;
+&lt;p&gt;Texnik strategiya, arxitektura loyihalash va raqamli transformatsiya bo'yicha maslahatlar.&lt;/p&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="portfolio" id="portfolio"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="label"&gt;Portfolio&lt;/span&gt;
+&lt;h2&gt;Yakunlangan loyihalar&lt;/h2&gt;
+&lt;p&gt;Har bir loyiha — bizning professional darajamizning isboti&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="portfolio-grid"&gt;
+&lt;article class="portfolio-card"&gt;
+&lt;div class="portfolio-img portfolio-img-1"&gt;&lt;div class="mock" aria-hidden="true"&gt;&amp;#128187;&lt;/div&gt;&lt;/div&gt;
+&lt;div class="portfolio-info"&gt;
+&lt;span class="tag"&gt;Veb-sayt&lt;/span&gt;
+&lt;h3&gt;E-commerce platforma&lt;/h3&gt;
+&lt;p&gt;Zamonaviy onlayn do'kon — to'lov tizimi, ombor boshqaruvi va admin panel bilan. Demo loyiha.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;article class="portfolio-card"&gt;
+&lt;div class="portfolio-img portfolio-img-2"&gt;&lt;div class="mock" aria-hidden="true"&gt;&amp;#128241;&lt;/div&gt;&lt;/div&gt;
+&lt;div class="portfolio-info"&gt;
+&lt;span class="tag"&gt;Mobil ilova&lt;/span&gt;
+&lt;h3&gt;Fitnes treker ilovasi&lt;/h3&gt;
+&lt;p&gt;Sog'lom turmush tarzi uchun mobil ilova — mashq kuzeatiri, retseptlar va progress kuzatuvi. Demo.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;article class="portfolio-card"&gt;
+&lt;div class="portfolio-img portfolio-img-3"&gt;&lt;div class="mock" aria-hidden="true"&gt;&amp;#128202;&lt;/div&gt;&lt;/div&gt;
+&lt;div class="portfolio-info"&gt;
+&lt;span class="tag"&gt;Dashboard&lt;/span&gt;
+&lt;h3&gt;Analitika paneli&lt;/h3&gt;
+&lt;p&gt;Biznes ko'rsatkichlarini vizuallashtirish uchun interaktiv dashboard. Real-vaqt ma'lumotlar. Demo.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;p class="demo-note"&gt;* Barcha loyihalar portfolio demo uchun keltirilgan. Real mijoz loyihalari emas.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="process" id="process"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="label"&gt;Jarayon&lt;/span&gt;
+&lt;h2&gt;Ishlash tamoyillarimiz&lt;/h2&gt;
+&lt;p&gt;Har bir loyiha shaffof va tizimli jarayon asosida amalga oshiriladi&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="process-steps"&gt;
+&lt;div class="process-step"&gt;
+&lt;div class="step-number"&gt;1&lt;/div&gt;
+&lt;h3&gt;Tahlil&lt;/h3&gt;
+&lt;p&gt;Loyiha maqsadlarini tushunish, raqobatchilarni tahlil qilish va texnik topshiriqni shakllantirish.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="process-step"&gt;
+&lt;div class="step-number"&gt;2&lt;/div&gt;
+&lt;h3&gt;Dizayn&lt;/h3&gt;
+&lt;p&gt;UI/UX dizayn, prototiplash va vizual konsepsiya yaratish. Foydalanuvchi tajribasiga e'tibor.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="process-step"&gt;
+&lt;div class="step-number"&gt;3&lt;/div&gt;
+&lt;h3&gt;Ishlab chiqish&lt;/h3&gt;
+&lt;p&gt;Zamonaviy texnologiyalar yordamida dasturlash, kod sifatini nazorat qilish va testlash.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="process-step"&gt;
+&lt;div class="step-number"&gt;4&lt;/div&gt;
+&lt;h3&gt;Topshirish&lt;/h3&gt;
+&lt;p&gt;Loyihani ishga tushirish, hujjatlashtirish va qo'llab-quvvatlash xizmatini ta'minlash.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="contact" id="contact"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-header"&gt;
+&lt;span class="label"&gt;Aloqa&lt;/span&gt;
+&lt;h2&gt;Biz bilan bog'laning&lt;/h2&gt;
+&lt;p&gt;Loyihangiz haqida gaplashamiz — birinchi maslahat bepul&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="contact-wrapper"&gt;
+&lt;div class="contact-info"&gt;
+&lt;h3&gt;Savollaringiz bormi?&lt;/h3&gt;
+&lt;p&gt;Biz sizga yordam berishga tayyormiz. Quyidagi manzillar orqali bog'laning yoki formani to'ldiring.&lt;/p&gt;
+&lt;div class="contact-item"&gt;
+&lt;div class="icon" aria-hidden="true"&gt;&amp;#128205;&lt;/div&gt;
+&lt;div class="detail"&gt;&lt;h4&gt;Manzil&lt;/h4&gt;&lt;p&gt;Toshkent sh., Yunusobod tumani (namunaviy)&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="contact-item"&gt;
+&lt;div class="icon" aria-hidden="true"&gt;&amp;#128222;&lt;/div&gt;
+&lt;div class="detail"&gt;&lt;h4&gt;Telefon&lt;/h4&gt;&lt;p&gt;+998 90 987 65 43 (namunaviy)&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="contact-item"&gt;
+&lt;div class="icon" aria-hidden="true"&gt;&amp;#9993;&amp;#65039;&lt;/div&gt;
+&lt;div class="detail"&gt;&lt;h4&gt;Email&lt;/h4&gt;&lt;p&gt;hello@nexora-example.uz (namunaviy)&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;form class="contact-form" id="contactForm" aria-label="Aloqa formasi" novalidate&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="name"&gt;Ismingiz *&lt;/label&gt;
+&lt;input type="text" id="name" name="name" required placeholder="Ismingizni kiriting"&gt;
+&lt;/div&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="email"&gt;Email *&lt;/label&gt;
+&lt;input type="email" id="email" name="email" required placeholder="email@example.com"&gt;
+&lt;/div&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="service-type"&gt;Xizmat turi&lt;/label&gt;
+&lt;select id="service-type" name="service-type"&gt;
+&lt;option value=""&gt;Tanlang&lt;/option&gt;
+&lt;option value="web"&gt;Veb-sayt&lt;/option&gt;
+&lt;option value="mobile"&gt;Mobil ilova&lt;/option&gt;
+&lt;option value="design"&gt;UI/UX dizayn&lt;/option&gt;
+&lt;option value="marketing"&gt;Raqamli marketing&lt;/option&gt;
+&lt;option value="consulting"&gt;Konsalting&lt;/option&gt;
+&lt;option value="other"&gt;Boshqa&lt;/option&gt;
+&lt;/select&gt;
+&lt;/div&gt;
+&lt;div class="form-group"&gt;
+&lt;label for="message"&gt;Xabar *&lt;/label&gt;
+&lt;textarea id="message" name="message" required placeholder="Loyihangiz haqida qisqacha yozing..."&gt;&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;button type="submit" class="btn btn-cyan" style="width:100%"&gt;Xabar yuborish&lt;/button&gt;
+&lt;div class="form-success" id="formSuccess" role="alert"&gt;
+&amp;#10003; Rahmat! Xabaringiz muvaffaqiyatli yuborildi. Tez orada siz bilan bog'lanamiz.
+&lt;/div&gt;
+&lt;/form&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;footer&gt;
+&lt;div class="footer-content"&gt;
+&lt;div class="footer-brand"&gt;
+&lt;a href="#hero" class="logo"&gt;&lt;span class="nex"&gt;NEXO&lt;/span&gt;RA&lt;/a&gt;
+&lt;p&gt;Raqamli yechimlar agentligi. Kelajak texnologiyalari bilan bizning bilan tanishing.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="footer-col"&gt;
+&lt;h4&gt;Navigatsiya&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#services"&gt;Xizmatlar&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#portfolio"&gt;Portfolio&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#process"&gt;Jarayon&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#contact"&gt;Aloqa&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="footer-col"&gt;
+&lt;h4&gt;Aloqa&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="tel:+998909876543"&gt;+998 90 987 65 43&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="mailto:hello@nexora-example.uz"&gt;hello@nexora-example.uz&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#contact"&gt;Toshkent, O'zbekiston&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="footer-bottom"&gt;
+&lt;p&gt;&amp;copy; 2024 NEXORA. Barcha huquqlar himoyalangan. | Portfolio demo loyiha.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/footer&gt;
+&lt;script&gt;
+var hamburger=document.getElementById('hamburger');
+var navLinks=document.getElementById('navLinks');
+hamburger.addEventListener('click',function(){
+navLinks.classList.toggle('open');
+hamburger.setAttribute('aria-expanded',navLinks.classList.contains('open'));
+});
+navLinks.querySelectorAll('a').forEach(function(a){
+a.addEventListener('click',function(){
+navLinks.classList.remove('open');
+hamburger.setAttribute('aria-expanded','false');
+});
+});
+document.getElementById('contactForm').addEventListener('submit',function(e){
+e.preventDefault();
+var success=document.getElementById('formSuccess');
+success.classList.add('show');
+this.reset();
+setTimeout(function(){success.classList.remove('show');},5000);
+});
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
